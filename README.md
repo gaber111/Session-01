@@ -4,6 +4,8 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-1f2937?style=flat-square)
 
+🔗 **Live demo:** [https://gaber111.github.io/Session-01/](https://gaber111.github.io/Session-01/)
+
 ## 📖 1. Project Overview
 
 Session 01 was about the tools before the page: create a file with an `.HTML` extension, type the tags by hand, save it, then open it in the browser to see what those tags do.
